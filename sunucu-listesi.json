@@ -1,0 +1,102 @@
+{
+ "updated_at": "2026-12-24T00:06:10.212977Z",
+ "endpoints": {
+  "shadowsocks": {
+   "server": "jombh-35-252-241-245.run.pinggy-free.link",
+   "port": 37229,
+   "ip": "104.128.228.141",
+   "local_port": 21111
+  },
+  "hysteria2": {
+   "server": "tshbx-35-252-241-245.run.pinggy-free.link",
+   "port": 26950,
+   "ip": "104.128.228.141",
+   "local_port": 21101
+  },
+  "hysteria1": {
+   "server": "leshh-35-252-241-245.run.pinggy-free.link",
+   "port": 26950,
+   "ip": "66.228.58.244",
+   "local_port": 21102
+  },
+  "zivpn_udp": {
+   "server": "cfpow-35-252-241-245.run.pinggy-free.link",
+   "port": 26950,
+   "ip": null,
+   "local_port": 21106
+  },
+  "bhttp_v2": {
+   "server": "fixal-35-252-241-245.run.pinggy-free.link",
+   "port": 40223,
+   "ip": "66.228.58.244",
+   "local_port": 21103
+  },
+  "udp_custom": {
+   "server": "qslyl-35-252-241-245.run.pinggy-free.link",
+   "port": 40855,
+   "ip": "66.228.58.244",
+   "local_port": 21104
+  },
+  "vless_tcp": {
+   "server": "ljzcn-35-252-241-245.run.pinggy-free.link",
+   "port": 43047,
+   "ip": "173.255.198.74",
+   "local_port": 21108
+  },
+  "vless_ws": {
+   "server": "dnudw-35-252-241-245.run.pinggy-free.link",
+   "port": 39951,
+   "ip": "173.255.198.74",
+   "local_port": 21109
+  },
+  "vmess": {
+   "server": "blrde-35-252-241-245.run.pinggy-free.link",
+   "port": 35489,
+   "ip": "104.128.228.141",
+   "local_port": 21110
+  },
+  "trojan": {
+   "server": "ymfpu-35-252-241-245.run.pinggy-free.link",
+   "port": 35229,
+   "ip": "104.128.228.141",
+   "local_port": 21112
+  },
+  "anytls": {
+   "server": "xxzsw-35-252-241-245.run.pinggy-free.link",
+   "port": 44741,
+   "ip": "66.228.58.244",
+   "local_port": 21113
+  },
+  "vless_reality": {
+   "server": "kynev-35-252-241-245.run.pinggy-free.link",
+   "port": 42673,
+   "ip": "66.228.58.244",
+   "local_port": 21114
+  },
+  "socks5": {
+   "server": "cuzbq-35-252-241-245.run.pinggy-free.link",
+   "port": 32845,
+   "ip": "173.255.198.74",
+   "local_port": 21115
+  },
+  "http_proxy": {
+   "server": "bdvog-35-252-241-245.run.pinggy-free.link",
+   "port": 46011,
+   "ip": "104.128.228.141",
+   "local_port": 21116
+  },
+  "ssh": {
+   "server": "cjgtz-35-252-241-245.run.pinggy-free.link",
+   "port": 38315,
+   "ip": "104.128.228.141",
+   "local_port": 21222
+  },
+  "udp_tuic": {
+   "server": "soqhg-35-252-241-245.run.pinggy-free.link",
+   "port": 26950,
+   "ip": "173.255.198.74",
+   "local_port": 21107
+  }
+ },
+ "note": "Pinggy ucretsiz tunel adresleri doner; bu liste publish_list.py ile yenilenir."
+}
