@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T02:23:52.044967Z",
+ "updated_at": "2026-12-24T02:27:24.433760Z",
  "endpoints": {
   "hysteria2": {
    "server": "iakih-35-252-241-245.run.pinggy-free.link",
@@ -90,6 +90,12 @@
    "port": 39729,
    "ip": "172.232.25.247",
    "local_port": 21222
+  },
+  "udp_tuic": {
+   "server": "ojzxc-35-252-241-245.run.pinggy-free.link",
+   "port": 26950,
+   "ip": "172.235.51.109",
+   "local_port": 21107
   }
  },
  "note": "Pinggy ucretsiz tunel adresleri doner; bu liste publish_list.py ile yenilenir."
